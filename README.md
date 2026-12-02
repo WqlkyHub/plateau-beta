@@ -10,8 +10,8 @@ choisis de partager un projet avec un autre appareil.
 
 Va dans **[Releases](../../releases/latest)** et télécharge :
 
-- **Windows** : `Plateau_0.6.12_x64-setup.exe` (environ 6 Mo) ;
-- **Mac** : `Plateau_0.6.12_universal.dmg` (Mac Apple Silicon et Intel, macOS 11 ou plus récent).
+- **Windows** : `Plateau_0.6.13_x64-setup.exe` (environ 6 Mo) ;
+- **Mac** : `Plateau_0.6.13_universal.dmg` (Mac Apple Silicon et Intel, macOS 11 ou plus récent).
 
 ## Installer sur Windows
 
@@ -22,8 +22,8 @@ Va dans **[Releases](../../releases/latest)** et télécharge :
 
 Configuration : Windows 10 ou 11, 64 bits. Si Microsoft Edge WebView2 manque (rare), l'installateur le télécharge.
 
-**Vérifier le fichier (facultatif)** : dans PowerShell, `Get-FileHash .\Plateau_0.6.12_x64-setup.exe` doit afficher
-`D4E5548EC40E158829BEA46E287621FEE30E061C77BBD6529B42E82A8092F7C7`.
+**Vérifier le fichier (facultatif)** : dans PowerShell, `Get-FileHash .\Plateau_0.6.13_x64-setup.exe` doit afficher
+`03D6B6F1B435EDCC634AF3D984C00DBF89074F38B101098AF6083C12D748F4D7`.
 
 ### Installer sur Mac
 
@@ -42,8 +42,8 @@ Configuration : Windows 10 ou 11, 64 bits. Si Microsoft Edge WebView2 manque (ra
 Les mises à jour s'installent ensuite depuis Plateau, comme sous Windows. La version Mac est toute neuve : tes retours
 sont encore plus précieux.
 
-**Vérifier le fichier (facultatif)** : dans le Terminal, `shasum -a 256 Plateau_0.6.12_universal.dmg` doit afficher
-`1c032e2eafb525066d53005d09f9ce97e7cb43d86812e50de0275eabc3911c72`.
+**Vérifier le fichier (facultatif)** : dans le Terminal, `shasum -a 256 Plateau_0.6.13_universal.dmg` doit afficher
+`5fabec2b7aa6e3cd0c06c512ae3914bdba033bc0415f02b6271a79f5ce6bb24a`.
 
 ## Pour commencer
 

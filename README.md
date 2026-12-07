@@ -10,9 +10,9 @@ choisis de partager un projet avec un autre appareil.
 
 Va dans **[Releases](../../releases/latest)** et télécharge :
 
-- **Windows** : `Plateau_0.6.17_x64-setup.exe` (environ 6 Mo) ;
+- **Windows** : `Plateau_0.6.18_x64-setup.exe` (environ 6 Mo) ;
 - **Mac** : `Plateau_0.6.14_universal.dmg`, sur la page de la **[version 0.6.14](../../releases/tag/v0.6.14)** (Mac Apple
-  Silicon et Intel, macOS 11 ou plus récent). Les versions 0.6.15 à 0.6.17 pour Mac arrivent plus tard.
+  Silicon et Intel, macOS 11 ou plus récent). Les versions 0.6.15 à 0.6.18 pour Mac arrivent plus tard.
 
 ## Installer sur Windows
 
@@ -23,8 +23,8 @@ Va dans **[Releases](../../releases/latest)** et télécharge :
 
 Configuration : Windows 10 ou 11, 64 bits. Si Microsoft Edge WebView2 manque (rare), l'installateur le télécharge.
 
-**Vérifier le fichier (facultatif)** : dans PowerShell, `Get-FileHash .\Plateau_0.6.17_x64-setup.exe` doit afficher
-`E63FE58B88B8CA1CB49F105FDFA52EDD9BA7F46E564098B5FBBC5D52D40CD47D`.
+**Vérifier le fichier (facultatif)** : dans PowerShell, `Get-FileHash .\Plateau_0.6.18_x64-setup.exe` doit afficher
+`2513B1AE3D954D1C0C937DD1630E85DDE60DBC0651B57E67C9B46D775FA709CF`.
 
 ### Installer sur Mac
 
